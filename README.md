@@ -1,11 +1,20 @@
-<div align="center">
+# JARVIS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bilingual Urdu and English Personal AI Voice Assistant with a natural female voice, rewritten as a React + Express web application.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Assistant**: Holographic voice orb with microphone audio reactivity, Web Speech API recognition (Urdu, Roman Urdu, and English), quick bilingual prompt chips, live conversation feed, and pinned command input bar.
+- **Bilingual Female TTS**: Automatic Urdu/English script segmentation using the Web Speech Synthesis API with female voice scoring, speed/pitch/volume controls, and live voice preview.
+- **History**: Persistent conversation history stored in `localStorage` with language filtering (`All`, `اردو`, `Roman Urdu`, `English`, `Urdu + EN`), replay, copy, delete, and clear actions.
+- **Voice & Language Studio**: Language switching preferences (`Auto Bilingual`, `Urdu Priority`, `Roman Urdu + English`, `English Priority`), `"Hey Jarvis"` active wake word mode, and per-language voice selection.
+- **Device & Web Actions**: Live weather via Open-Meteo (`/api/weather`), battery status inspection, in-app brightness adjustment, email drafting with clipboard copy and `mailto:` launch, and web app / phone dialer quick links.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Configure `GEMINI_API_KEY` on the server environment for AI responses via `/api/jarvis/command`.

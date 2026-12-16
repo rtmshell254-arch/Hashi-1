@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/space_grotesk.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("/assets/fonts/noto_naskh_arabic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/jetbrains_mono.ttf") format("truetype");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-obsidian: #070b16;
+  --bg-midnight: #0d1529;
+  --bg-elevated: #131e3a;
+  --bg-elevated-high: #1a284b;
+  --aqua-cyan: #4de8e0;
+  --aqua-cyan-dim: #174a4d;
+  --deep-cyan-text: #002423;
+  --pearl-lavender: #b8a9ff;
+  --lavender-dim: #2b2452;
+  --champagne-amber: #f7c57a;
+  --amber-dim: #433214;
+  --text-primary: #f2f6ff;
+  --text-secondary: #a5b4d4;
+  --outline-subtle: #28375e;
+  --coral-error: #ff7a8a;
+  --coral-error-bg: #471822;
+  --emerald-success: #5ce0a8;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-body {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-urdu {
+  font-family: "Noto Naskh Arabic", "Plus Jakarta Sans", serif;
+}
+
+.font-mono-label {
+  font-family: "JetBrains Mono", monospace;
+}
+
+@keyframes jarvis-orb-pulse {
+  0%,
+  100% {
+    transform: scale(0.94);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes jarvis-orb-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-jarvis-pulse {
+  animation: jarvis-orb-pulse 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-jarvis-spin {
+  animation: jarvis-orb-spin 5.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-jarvis-pulse,
+  .animate-jarvis-spin {
+    animation: none;
+  }
+}
+
+/* Custom sleek scrollbar matching Midnight surface */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #28375e;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4f82;
+}
